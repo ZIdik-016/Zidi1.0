@@ -1,0 +1,10 @@
+{
+  "id": "zidi-review",
+  "name": "Zidi1.0",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Lightweight daily reflection, deep weekly synthesis, and Web Clipper inbox integration.",
+  "author": "Zidi",
+  "authorUrl": "https://github.com/ZIdik-016",
+  "isDesktopOnly": true
+}
