@@ -2,8 +2,15 @@
 
 把“每天轻量复盘、每周深度迭代、网页收藏筛选”合成一个开源 Obsidian 工作流。
 
-- [下载最新版本](https://github.com/ZIdik-016/Zidi1.0/releases/latest)
-- [查看源码](https://github.com/ZIdik-016/Zidi1.0)
+## 普通用户：只点这里下载
+
+### [⬇️ 下载 Zidi1.0 安装包](https://github.com/ZIdik-016/Zidi1.0/releases/download/1.0.0/Zidi1.0-install-1.0.0.zip)
+
+不要点击上面的 `src`、`tests`、`main.js` 等文件，它们是给开发者看的源码。
+
+下载后双击解压，把得到的 `zidi-review` 文件夹放进 Obsidian 仓库的 `.obsidian/plugins/`，重启 Obsidian，再到“设置 → 第三方插件”启用 **Zidi1.0**。
+
+> 当前是开源测试版，需要手动安装。上架 Obsidian 官方社区插件库后，才可以在 Obsidian 内搜索并一键安装。
 
 ## 包含什么
 
@@ -14,9 +21,9 @@
 - Web Clipper 收集箱：每周只读取标题、来源、状态和“为什么保存”，不读取收藏正文；最多选择 3 条进入周报。
 - 最多 2 条行动提醒摘要，可写入仓库内文件，也可选填外部提醒文件路径。
 
-## 测试安装
+## 完整安装步骤
 
-1. 打开 [Releases](https://github.com/ZIdik-016/Zidi1.0/releases)，下载并解压 `Zidi1.0-install-1.0.0.zip`。
+1. 点击上面的蓝色“下载 Zidi1.0 安装包”，下载并解压 `Zidi1.0-install-1.0.0.zip`。
 2. 把解压得到的 `zidi-review` 文件夹放入：
    `你的仓库/.obsidian/plugins/`
 3. 重启 Obsidian，在“设置 → 第三方插件”启用 **Zidi1.0**。
